@@ -47,7 +47,7 @@
       }
     } catch {
       connection.textContent = 'Servidor indisponível';
-      status.textContent = 'Abra o projeto pelo servidor Node (npm start), em http://localhost:3000. Abrir o HTML diretamente não conecta a IA.';
+      status.textContent = 'A IA ainda estar em desenvolvimento pela equipe System GFG.';
       status.hidden = false;
     }
   }
